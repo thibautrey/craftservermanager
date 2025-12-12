@@ -104,9 +104,9 @@ economy:
 
 ## 📚 Documentation
 
-- [`docs/API.md`](docs/API.md) – Complete API documentation
-- [`docs/CONFIG.md`](docs/CONFIG.md) – Configuration guide
-- [`CHANGELOG.md`](docs/CHANGELOG.md) – Version history
+- [API Documentation](https://docs.craftservermanager.com/api) – Complete API documentation
+- [Configuration Guide](https://docs.craftservermanager.com/config) – Configuration guide
+- [Changelog](https://docs.craftservermanager.com/changelog) – Version history
 
 ---
 
@@ -123,7 +123,7 @@ economy:
 ## 🔗 Useful Links
 
 - 🌐 [Official Website](https://craftservermanager.com)
-- 📖 [Full Documentation](docs/)
+- 📖 [Full Documentation](https://docs.craftservermanager.com)
 - 🐛 [Report a Bug](https://github.com/thibautrey/craftservermanager/issues)
 - 💬 [Discussions](https://github.com/thibautrey/craftservermanager/discussions)
 
