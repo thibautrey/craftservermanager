@@ -1,5 +1,7 @@
 # CraftServerManager
 
+![CraftServerManager Logo](./logo.png)
+
 ![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21%2B-brightgreen)
 ![Java](https://img.shields.io/badge/Java-17%2B-orange)
 ![React](https://img.shields.io/badge/React-18-blue)
