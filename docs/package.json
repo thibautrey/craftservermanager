@@ -1,0 +1,17 @@
+{
+  "name": "craftservermanager-api-docs",
+  "version": "1.0.0",
+  "description": "API Documentation for CraftServerManager",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "keywords": ["minecraft", "api", "documentation"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.25"
+  }
+}
